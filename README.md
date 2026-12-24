@@ -1,6 +1,9 @@
 # Data Steroid 🧹📊
 
-**Messy CSV/JSON in. Clean, deduped, charted data out — 100% in your browser.**
+**Messy CSV in. Clean, deduped, charted data out.**
+
+> Proof: European-number fixing, exact/key-column dedupe, missing-cell KPIs and a local canvas chart — your file never uploads.
+> **Try it: open `index.html`, drop a CSV, export the clean version.**
 
 ![Data Steroid — messy rows on the left, clean deduped table with stats, chart and export on the right](assets/hero.svg)
 
